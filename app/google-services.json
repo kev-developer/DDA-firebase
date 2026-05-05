@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "705688799112",
+    "project_id": "ejemplo-dda",
+    "storage_bucket": "ejemplo-dda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705688799112:android:6dac907295ab7827d75c3d",
+        "android_client_info": {
+          "package_name": "com.example.myapplicationddas7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdB98e_RttwGixyxrXgBKE7kU5Q9bX3GQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
